@@ -1,0 +1,68 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f4f8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8f1f8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  
+  <!-- Header -->
+  <rect width="800" height="80" fill="#2c3e50"/>
+  <text x="40" y="50" font-size="24" font-weight="bold" fill="#ffffff">Learning Platform</text>
+  
+  <!-- Sidebar -->
+  <rect width="200" height="520" y="80" fill="#34495e" opacity="0.8"/>
+  
+  <!-- Sidebar Items -->
+  <g fill="#95a5a6" font-size="14">
+    <text x="20" y="120" font-weight="bold">Dashboard</text>
+    <text x="20" y="160">Courses</text>
+    <text x="20" y="200">My Learning</text>
+    <text x="20" y="240">Progress</text>
+    <text x="20" y="280">Messages</text>
+    <text x="20" y="320">Settings</text>
+  </g>
+  
+  <!-- Main Content Area -->
+  <rect x="200" y="80" width="600" height="520" fill="#ecf0f1"/>
+  
+  <!-- Course Cards Grid -->
+  <g>
+    <!-- Card 1 -->
+    <rect x="220" y="110" width="260" height="180" rx="8" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+    <rect x="220" y="110" width="260" height="100" rx="8" fill="#3498db" opacity="0.9"/>
+    <text x="350" y="160" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Web Development</text>
+    <text x="245" y="205" font-size="12" fill="#7f8c8d">Learn modern web technologies</text>
+    <text x="245" y="225" font-size="11" fill="#95a5a6">12 Lessons • 4.8★</text>
+    
+    <!-- Card 2 -->
+    <rect x="520" y="110" width="260" height="180" rx="8" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+    <rect x="520" y="110" width="260" height="100" rx="8" fill="#e74c3c" opacity="0.9"/>
+    <text x="650" y="160" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">UI/UX Design</text>
+    <text x="545" y="205" font-size="12" fill="#7f8c8d">Master design principles</text>
+    <text x="545" y="225" font-size="11" fill="#95a5a6">15 Lessons • 4.9★</text>
+    
+    <!-- Card 3 -->
+    <rect x="220" y="320" width="260" height="180" rx="8" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+    <rect x="220" y="320" width="260" height="100" rx="8" fill="#2ecc71" opacity="0.9"/>
+    <text x="350" y="370" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Mobile Apps</text>
+    <text x="245" y="415" font-size="12" fill="#7f8c8d">Build iOS and Android apps</text>
+    <text x="245" y="435" font-size="11" fill="#95a5a6">18 Lessons • 4.7★</text>
+    
+    <!-- Card 4 -->
+    <rect x="520" y="320" width="260" height="180" rx="8" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+    <rect x="520" y="320" width="260" height="100" rx="8" fill="#f39c12" opacity="0.9"/>
+    <text x="650" y="370" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Data Science</text>
+    <text x="545" y="415" font-size="12" fill="#7f8c8d">Analyze and visualize data</text>
+    <text x="545" y="435" font-size="11" fill="#95a5a6">20 Lessons • 4.6★</text>
+  </g>
+  
+  <!-- Footer -->
+  <rect y="580" width="800" height="20" fill="#2c3e50"/>
+  <text x="400" y="595" font-size="12" fill="#95a5a6" text-anchor="middle">
+    UI/UX Redesign • Course Discovery • Student Engagement
+  </text>
+</svg>

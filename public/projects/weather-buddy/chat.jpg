@@ -1,0 +1,77 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chatGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <style>
+      @keyframes slideIn {
+        from { opacity: 0; transform: translateX(-20px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+      .message-left { animation: slideIn 0.6s ease-out; }
+      .message-right { animation: slideIn 0.6s ease-out 0.2s backwards; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#chatGrad)"/>
+  
+  <!-- Decorative glow elements -->
+  <ellipse cx="100" cy="100" rx="200" ry="150" fill="#06b6d4" opacity="0.08"/>
+  <ellipse cx="700" cy="500" rx="250" ry="200" fill="#3b82f6" opacity="0.06"/>
+  
+  <!-- Chat Header -->
+  <rect width="800" height="70" fill="#0f172a" opacity="0.9" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="40" cy="35" r="18" fill="#06b6d4" opacity="0.8"/>
+  <text x="70" y="40" font-size="16" font-weight="bold" fill="#ffffff">ChatBuddy AI</text>
+  <text x="70" y="55" font-size="11" fill="#64748b">Always online • Helping you decide</text>
+  <circle cx="760" cy="35" r="6" fill="#10b981" opacity="0.9"/>
+  
+  <!-- Messages Container -->
+  <g class="message-left">
+    <!-- Bot Message 1 -->
+    <rect x="50" y="110" width="280" height="60" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1" opacity="0.7"/>
+    <text x="70" y="135" font-size="13" fill="#ffffff">Hey there! 👋 I'm ChatBuddy,</text>
+    <text x="70" y="155" font-size="13" fill="#ffffff">your weather decision buddy!</text>
+  </g>
+  
+  <!-- User Message 1 -->
+  <g class="message-right">
+    <rect x="420" y="185" width="310" height="45" rx="16" fill="#0ea5e9" opacity="0.85" stroke="#0284c7" stroke-width="1"/>
+    <text x="440" y="215" font-size="13" fill="#ffffff">Will it rain on my parade tomorrow?</text>
+  </g>
+  
+  <!-- Bot Message 2 -->
+  <g class="message-left">
+    <rect x="50" y="250" width="320" height="95" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1" opacity="0.7"/>
+    <text x="70" y="275" font-size="13" fill="#06b6d4" font-weight="bold">Weather Check: 📍 Your Location</text>
+    <text x="70" y="300" font-size="12" fill="#cbd5e1">Tomorrow: 28°C, Light Breeze</text>
+    <text x="70" y="320" font-size="12" fill="#cbd5e1">Rain Risk: <tspan fill="#f59e0b">Moderate (35%)</tspan></text>
+    <text x="70" y="335" font-size="12" fill="#cbd5e1">Verdict: <tspan fill="#10b981">Safe to proceed!</tspan> ✨</text>
+  </g>
+  
+  <!-- User Message 2 -->
+  <g class="message-right">
+    <rect x="450" y="370" width="280" height="45" rx="16" fill="#0ea5e9" opacity="0.85" stroke="#0284c7" stroke-width="1"/>
+    <text x="470" y="400" font-size="13" fill="#ffffff">Perfect! What should I prepare?</text>
+  </g>
+  
+  <!-- Bot Message 3 - Quick Tips -->
+  <g class="message-left">
+    <rect x="50" y="435" width="340" height="110" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1" opacity="0.7"/>
+    <text x="70" y="460" font-size="13" fill="#06b6d4" font-weight="bold">💡 Quick Prep Tips:</text>
+    <text x="70" y="485" font-size="12" fill="#cbd5e1">✓ Light umbrella (just in case)</text>
+    <text x="70" y="505" font-size="12" fill="#cbd5e1">✓ UV protection for sunny spells</text>
+    <text x="70" y="525" font-size="12" fill="#cbd5e1">✓ Comfortable breathable outfit</text>
+  </g>
+  
+  <!-- Input Box -->
+  <rect x="50" y="560" width="700" height="30" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2" opacity="0.8"/>
+  <text x="70" y="582" font-size="12" fill="#64748b">Ask me anything about the weather...</text>
+  <circle cx="750" cy="575" r="8" fill="#06b6d4" opacity="0.8"/>
+  
+  <!-- Floating elements -->
+  <text x="20" y="580" font-size="24">☀️</text>
+  <text x="760" y="100" font-size="24">🌧️</text>
+</svg>
